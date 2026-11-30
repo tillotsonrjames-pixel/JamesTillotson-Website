@@ -1,0 +1,8 @@
+{
+  // Cloudflare Worker that serves the static site in ./public at jamestillotson.me
+  "name": "steep-rice-1434",
+  "compatibility_date": "2026-11-30",
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "jamestillotson.me", "custom_domain": true }],
+  "workers_dev": false
+}

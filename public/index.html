@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>James Tillotson</title>
+<meta name="description" content="James Tillotson: sales and entrepreneurship student building honest businesses that pay back the people who use them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Layout: dark-forest hero with faint topographic contours (Utah mountains, the guitar artwork),
+   then calm off-white sections on one 12-column grid; case studies use an agency-style meta strip
+   (Source / Role / Year), a metric row, and short labeled paragraphs. Gold is reserved for numbers. */
+:root{
+  --hero:#1E3B34; --hero-2:#244A41; --on-hero:#F2F6F3; --on-hero-muted:#B9CCC1; --on-hero-line:rgba(255,255,255,.14);
+  --forest:#2F5D50; --sage:#A8C3A0; --gold:#E0A43A; --gold-ink:#9A6A14;
+  --bg:#F6F7F4; --surface:#FFFFFF; --ink:#17201C; --muted:#5A6761; --line:#E0E5DE; --tag:#EEF2EC;
+  --accent-ink:#2F5D50;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --r:16px; --nav-h:64px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --hero:#142A24; --hero-2:#183129; --on-hero:#F2F6F3; --on-hero-muted:#B9CCC1; --on-hero-line:rgba(255,255,255,.12);
+  --forest:#2F5D50; --sage:#9FBE97; --gold:#E8B04E; --gold-ink:#E8B04E;
+  --bg:#0F1512; --surface:#151D19; --ink:#E7EEEA; --muted:#9BA9A2; --line:#24302A; --tag:#1B2520;
+  --accent-ink:#9FC497; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --hero:#142A24; --hero-2:#183129; --on-hero:#F2F6F3; --on-hero-muted:#B9CCC1; --on-hero-line:rgba(255,255,255,.12);
+  --forest:#2F5D50; --sage:#9FBE97; --gold:#E8B04E; --gold-ink:#E8B04E;
+  --bg:#0F1512; --surface:#151D19; --ink:#E7EEEA; --muted:#9BA9A2; --line:#24302A; --tag:#1B2520;
+  --accent-ink:#9FC497; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + env(safe-area-inset-top,0px) + 8px)}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p,ul,dl,figure{margin:0}
+ul{padding:0;list-style:none}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+.tnum{font-variant-numeric:tabular-nums}
+
+/* ---------- nav ---------- */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--hero)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:25;background:color-mix(in srgb,var(--hero) 94%,transparent);backdrop-filter:saturate(140%) blur(10px);-webkit-backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--on-hero-line);color:var(--on-hero)}
+.nav .wrap{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.05rem;letter-spacing:-.01em}
+.brand i{width:28px;height:28px;border-radius:8px;background:var(--sage);color:var(--hero);display:grid;place-items:center;font-style:normal;font-size:.8rem;font-weight:800}
+.links{display:flex;align-items:center;gap:4px}
+.links a{position:relative;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--on-hero-muted);padding:8px 10px;border-radius:8px;transition:color .2s}
+.links a:hover{color:var(--on-hero)}
+.links a.active{color:var(--on-hero)}
+.links a.active::after{content:"";position:absolute;left:10px;right:10px;bottom:2px;height:2px;border-radius:2px;background:var(--gold)}
+.links .nav-cta{margin-left:10px;text-decoration:none;font-size:.88rem;font-weight:600;padding:8px 14px;border-radius:10px;background:var(--on-hero);color:var(--hero)}
+.links .nav-cta:hover{background:#fff;color:var(--hero)}
+.links .nav-cta::after{display:none}
+.menu-btn{display:none;background:transparent;color:var(--on-hero);border:1px solid var(--on-hero-line);border-radius:10px;padding:7px 12px;font:600 .88rem var(--body);cursor:pointer}
+@media (max-width:860px){
+  .menu-btn{display:inline-flex}
+  .links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:var(--hero);border-bottom:1px solid var(--on-hero-line);padding:8px max(20px,env(safe-area-inset-right,0px)) 16px max(20px,env(safe-area-inset-left,0px))}
+  .nav.open .links{display:flex}
+  .links a{padding:12px 4px;font-size:1rem;border-bottom:1px solid var(--on-hero-line);border-radius:0}
+  .links a.active::after{display:none}
+  .links a.active{color:var(--gold)}
+  .links .nav-cta{margin:14px 0 0;text-align:center;padding:12px;border-bottom:0;border-radius:10px}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 85% 10%,var(--hero-2) 0%,var(--hero) 60%);color:var(--on-hero)}
+/* topographic contours: sage on the green bands, forest green on the light sections */
+.topo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;display:block}
+.topo path{fill:none;stroke-width:1;vector-effect:non-scaling-stroke}
+.topo.on-dark path{stroke:var(--sage);stroke-opacity:.11}
+.topo.on-light path{stroke:var(--forest);stroke-opacity:.075}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .topo.on-light path{stroke:var(--sage);stroke-opacity:.055}}
+:root[data-theme="dark"] .topo.on-light path{stroke:var(--sage);stroke-opacity:.055}
+.section,.contact{position:relative}
+.section > .wrap,.contact > .wrap{position:relative;z-index:1}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,80px);align-items:center;padding-block:clamp(56px,8vw,104px) clamp(56px,8vw,96px)}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:.85rem;font-weight:500;color:var(--on-hero);background:rgba(255,255,255,.06);border:1px solid var(--on-hero-line);border-radius:999px;padding:6px 14px 6px 10px}
+.dot{width:8px;height:8px;border-radius:50%;background:#6FD39A;box-shadow:0 0 0 0 rgba(111,211,154,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(111,211,154,.55)}70%{box-shadow:0 0 0 8px rgba(111,211,154,0)}100%{box-shadow:0 0 0 0 rgba(111,211,154,0)}}
+.hero h1{font-size:clamp(3rem,7.6vw,5.9rem);font-weight:800;line-height:.95;letter-spacing:-.035em;margin-top:26px}
+.hero .lede{font-size:clamp(1.12rem,1.8vw,1.35rem);line-height:1.5;color:var(--on-hero-muted);max-width:36ch;margin-top:22px}
+.hero .lede b{color:var(--on-hero);font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 .95rem var(--body);padding:13px 20px;border-radius:12px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.btn-primary{background:var(--gold);color:#1B1A14}
+.btn-primary:hover{background:#ECB34F}
+.btn-line{border-color:var(--on-hero-line);color:var(--on-hero)}
+.btn-line:hover{border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.05)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-top:1px solid var(--on-hero-line)}
+.stats div{padding:20px 16px 0 0}
+.stats div + div{padding-left:20px;border-left:1px solid var(--on-hero-line)}
+.stats b{display:block;font-family:var(--display);font-weight:700;font-size:clamp(1.7rem,3.2vw,2.5rem);line-height:1;color:var(--gold);letter-spacing:-.02em}
+.stats span{display:block;margin-top:8px;font-size:.84rem;line-height:1.35;color:var(--on-hero-muted)}
+.portrait{position:relative;justify-self:end;width:min(100%,400px)}
+.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.now{position:absolute;left:-28px;bottom:28px;max-width:250px;background:var(--surface);color:var(--ink);border-radius:14px;padding:14px 16px;box-shadow:0 18px 40px -12px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:4px}
+.now .mono{color:var(--muted);font-size:.66rem}
+.now b{font-family:var(--display);font-weight:700;font-size:1rem;line-height:1.25}
+.now span{font-size:.84rem;color:var(--muted)}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+  .portrait{justify-self:start;width:min(100%,360px);order:-1}
+  .now{left:auto;right:-12px}
+}
+@media (max-width:520px){
+  .stats{grid-template-columns:1fr}
+  .stats div,.stats div + div{padding:16px 0;border-left:0;border-bottom:1px solid var(--on-hero-line);display:flex;align-items:baseline;gap:14px}
+  .stats span{margin-top:0}
+  .now{right:8px;bottom:12px;max-width:220px}
+}
+
+/* ---------- sections ---------- */
+.section{padding-block:clamp(72px,10vw,128px)}
+.section + .section{border-top:1px solid var(--line)}
+.head{display:flex;flex-direction:column;gap:14px;margin-bottom:clamp(36px,5vw,56px);max-width:760px}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--accent-ink)}
+.kicker::after{content:"";width:40px;height:1px;background:currentColor;opacity:.5}
+.head h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:700;line-height:1.05}
+.head p{color:var(--muted);font-size:1.06rem;max-width:58ch}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,80px);align-items:start}
+.about-photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+.about-body{display:flex;flex-direction:column;gap:28px;min-width:0}
+.bio{display:flex;flex-direction:column;gap:16px;max-width:62ch}
+.bio p:first-child{font-size:1.25rem;line-height:1.55;color:var(--ink)}
+.bio p{font-size:1.06rem;color:var(--muted)}
+.headed{border-left:3px solid var(--gold);padding:4px 0 4px 20px;display:flex;flex-direction:column;gap:6px}
+.headed .mono{color:var(--muted)}
+.headed b{font-family:var(--display);font-size:1.45rem;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.headed span{color:var(--muted)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:12px 24px;padding-top:24px;border-top:1px solid var(--line)}
+.facts dt{color:var(--muted);padding-top:3px}
+.facts dd{margin:0}
+.inline-list{display:flex;flex-wrap:wrap;gap:6px 0}
+.inline-list li{font-weight:500}
+.inline-list li:not(:last-child)::after{content:"·";margin:0 10px;color:var(--muted)}
+@media (max-width:820px){.about{grid-template-columns:1fr}.about-photo{max-width:380px}}
+@media (max-width:480px){.facts{grid-template-columns:1fr;gap:4px}.facts dd{margin-bottom:12px}}
+
+/* skills */
+.skills{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px)}
+.skills h3{font-size:1.25rem;font-weight:700;display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.skills h3 .mono{color:var(--muted);font-family:var(--mono);font-weight:500;letter-spacing:.12em}
+.hard{display:flex;flex-direction:column}
+.hard-row{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.hard-row .mono{color:var(--muted);padding-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags li{font-size:.9rem;font-weight:500;padding:5px 11px;border-radius:8px;background:var(--tag);line-height:1.4}
+.tags li small{color:var(--muted);font-weight:400;margin-left:4px;font-size:.82rem}
+.soft li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.soft b{font-weight:600}
+.soft span{color:var(--muted);font-size:.9rem;text-align:right}
+.interests{margin-top:40px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;color:var(--muted)}
+.interests .mono{color:var(--accent-ink)}
+@media (max-width:860px){.skills{grid-template-columns:1fr}}
+@media (max-width:480px){.hard-row{grid-template-columns:1fr;gap:8px}.hard-row .mono{padding-top:0}.soft li{grid-template-columns:1fr;gap:2px}.soft span{text-align:left}}
+
+/* showcase */
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.jump a{font-size:.88rem;font-weight:500;text-decoration:none;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);transition:border-color .2s}
+.jump a:hover{border-color:var(--accent-ink)}
+.cases{display:flex;flex-direction:column;gap:clamp(64px,9vw,112px)}
+.case{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,64px);align-items:start}
+.case-media{display:flex;flex-direction:column;gap:12px;min-width:0;position:sticky;top:calc(var(--nav-h) + env(safe-area-inset-top,0px) + 24px)}
+.frame{overflow:hidden;border-radius:var(--r);background:var(--tag);border:1px solid var(--line)}
+.frame img,.frame video{width:100%;height:auto;transition:transform .5s ease}
+.case:hover .frame img{transform:scale(1.015)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two .frame img{aspect-ratio:1/1;object-fit:cover}
+.two.tall .frame img{aspect-ratio:7/9}
+.cap{font-size:.84rem;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ai-chip{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:6px;padding:2px 7px;color:var(--ink)}
+.case-body{display:flex;flex-direction:column;gap:22px;min-width:0}
+.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.meta dt{color:var(--muted);margin-bottom:4px}
+.meta dd{margin:0;font-size:.92rem;font-weight:500;line-height:1.35}
+.case h3{font-size:clamp(1.6rem,2.8vw,2.15rem);font-weight:700;line-height:1.08}
+.status-tag{display:inline-block;vertical-align:middle;margin-left:6px;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink);border:1px solid currentColor;border-radius:999px;padding:3px 9px;position:relative;top:-4px}
+.bl{display:flex;flex-direction:column;gap:6px}
+.bl .mono,.labeled .mono{color:var(--accent-ink)}
+.bl p{font-size:1.14rem;line-height:1.5;font-weight:500}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{padding:16px 12px 16px 0}
+.metrics div + div{padding-left:16px;border-left:1px solid var(--line)}
+.metrics b{display:block;font-family:var(--display);font-weight:700;font-size:1.65rem;line-height:1;color:var(--gold-ink);letter-spacing:-.02em}
+.metrics span{display:block;margin-top:6px;font-size:.8rem;line-height:1.3;color:var(--muted)}
+.labeled{display:grid;grid-template-columns:96px 1fr;gap:6px 16px}
+.labeled .mono{padding-top:4px}
+.labeled p{color:var(--muted);font-size:.97rem}
+.takeaway{font-style:italic;color:var(--ink)!important}
+@media (max-width:960px){.case{grid-template-columns:1fr}.case-media{position:static}}
+@media (max-width:480px){.meta{grid-template-columns:1fr 1fr}.labeled{grid-template-columns:1fr;gap:2px}.labeled p{margin-bottom:10px}.metrics b{font-size:1.3rem}}
+
+/* resume */
+.resume{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,32px)}
+.doc{display:flex;align-items:center;gap:18px;min-width:0;flex:1 1 340px}
+.doc-icon{width:56px;height:68px;flex:none;border-radius:8px;background:var(--tag);display:grid;place-items:center;font-family:var(--mono);font-size:.7rem;color:var(--accent-ink);border:1px solid var(--line)}
+.doc h3{font-family:var(--body);font-size:1.05rem;font-weight:600;letter-spacing:0;word-break:break-word}
+.doc p{color:var(--muted);font-size:.92rem;margin-top:2px}
+.btn-dark{background:var(--ink);color:var(--bg)}
+.btn-dark:hover{opacity:.9}
+
+/* resume sheet: stays white like real paper in both themes */
+.paper-wrap{display:flex;flex-direction:column;align-items:center;gap:18px}
+.paper-bar{width:100%;max-width:860px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.paper-bar p{color:var(--muted);font-size:.92rem}
+.paper-bar .mono{color:var(--accent-ink);margin-right:10px}
+.sheet{position:relative;width:100%;max-width:860px}
+.sheet::before{content:"";position:absolute;inset:12px -10px -12px 10px;background:var(--line);border-radius:6px}
+.paper{position:relative;background:#FFFFFF;color:#151515;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 30px 70px -30px rgba(0,0,0,.4);
+  padding:clamp(24px,6.5vw,64px) clamp(18px,7vw,72px);font-family:"Tinos","Times New Roman",Times,serif;font-size:clamp(12.5px,1.5vw,15px);line-height:1.34}
+.paper .r-name{font-family:inherit;text-align:center;font-size:1.8em;font-weight:700;letter-spacing:0;color:#151515}
+.paper .r-contact{text-align:center;margin-top:2px}
+.paper .r-contact span{margin:0 .35em;color:#8A8A8A}
+.paper .r-contact a{color:inherit;text-decoration:none}
+.paper .r-contact a:hover{text-decoration:underline}
+.paper .r-sec{font-family:inherit;font-variant:small-caps;font-size:1.1em;font-weight:700;letter-spacing:.02em;border-bottom:1.3px solid #151515;margin:1.15em 0 .35em;padding-bottom:1px;color:#151515}
+.paper .r-row{display:flex;justify-content:space-between;align-items:baseline;gap:1em}
+.paper .r-row span{text-align:right;white-space:nowrap}
+.paper .r-org{margin-top:.5em}
+.paper .r-sec + .r-org{margin-top:0}
+.paper .r-list{margin:.1em 0 0}
+.paper .r-list li{position:relative;padding-left:1.35em}
+.paper .r-list li::before{content:"\25AA";position:absolute;left:.3em;font-size:.8em;top:.12em}
+@media (max-width:560px){.paper .r-row{flex-direction:column;gap:0}.paper .r-row span{text-align:left;white-space:normal;color:#555;font-size:.95em}.sheet::before{inset:8px -5px -8px 5px}}
+
+/* involvement */
+.involve{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
+.involve h3{font-size:1.15rem;font-weight:700;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.involve li{padding:16px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:3px}
+.involve .mono{color:var(--muted);font-size:.68rem}
+.involve b{font-weight:600;line-height:1.35}
+.involve span{color:var(--muted);font-size:.9rem;line-height:1.45}
+@media (max-width:860px){.involve{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--hero);color:var(--on-hero);position:relative;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,6vw,80px);align-items:center;padding-block:clamp(72px,10vw,120px)}
+.contact .kicker{color:var(--sage)}
+.contact h2{font-size:clamp(2.4rem,5.6vw,4.2rem);font-weight:800;line-height:1;letter-spacing:-.03em;margin-top:16px}
+.contact .lede{color:var(--on-hero-muted);font-size:1.12rem;max-width:48ch;margin-top:18px}
+.channels{margin-top:36px;border-top:1px solid var(--on-hero-line)}
+.channel{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--on-hero-line)}
+.channel .mono{color:var(--on-hero-muted)}
+.channel a{font-family:var(--display);font-weight:600;font-size:clamp(1.05rem,2.2vw,1.35rem);text-decoration:none;word-break:break-all}
+.channel a:hover{color:var(--gold)}
+.copy{background:transparent;color:var(--on-hero);border:1px solid var(--on-hero-line);border-radius:8px;padding:6px 12px;font:600 .82rem var(--body);cursor:pointer}
+.copy:hover{border-color:rgba(255,255,255,.45)}
+.arrow{width:18px;height:18px;stroke:var(--on-hero-muted);fill:none;stroke-width:2}
+.contact-photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+.contact-photo figcaption{font-size:.82rem;color:var(--on-hero-muted);margin-top:10px}
+@media (max-width:860px){.contact .wrap{grid-template-columns:1fr}.contact-photo{max-width:320px}}
+@media (max-width:480px){.channel{grid-template-columns:1fr auto;gap:4px 12px}.channel .mono{grid-column:1 / -1}}
+footer{background:var(--hero);color:var(--on-hero-muted);font-size:.84rem;border-top:1px solid var(--on-hero-line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:22px}
+footer a{color:var(--on-hero);text-decoration:none}
+</style>
+</head>
+<body>
+<nav class="nav" id="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top"><i aria-hidden="true">JT</i>James Tillotson</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <div class="links" id="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#resume">Resume</a>
+      <a href="#involvement">Involvement</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="status"><span class="dot" aria-hidden="true"></span>Open to sales &amp; business development roles</span>
+      <h1>James<br>Tillotson</h1>
+      <p class="lede"><b>Sales and entrepreneurship student</b> building honest businesses that pay back the people who use them.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#showcase">See my work
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-line" href="#resume">Read my resume</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/james-tillotson" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="stats tnum">
+        <div><b>$175K</b><span>new revenue in my first 4 months</span></div>
+        <div><b>#1</b><span>Rookie, Tribe Marketing 2025</span></div>
+        <div><b>77</b><span>fiber sales since June 2026</span></div>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="img/headshot.jpg" alt="Headshot of James Tillotson smiling, wearing a navy collared sweater" width="800" height="1200">
+      <div class="now">
+        <span class="mono">Right now</span>
+        <b>Selling Utopia Fiber door to door</b>
+        <span>Miller Bros Sales · Utah</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker mono">About</span>
+      <h2>I sell like I'd want to be sold to.</h2>
+    </div>
+    <div class="about">
+      <img class="about-photo" src="img/portrait-outdoor.jpg" alt="James Tillotson in a tan suit and light blue tie, smiling outdoors among pine trees" width="640" height="800" loading="lazy">
+      <div class="about-body">
+        <div class="bio">
+          <p>I'm a Professional Sales student at UVU's Woodbury School of Business, and I've sold door to door, over the phone, and for my own business. My best run was closing $175K in 4 months as a pest control rep, and today I sell Utopia Fiber for Miller Bros Sales, with 77 sales since June.</p>
+          <p>What drives me is honesty: I'm tired of products built to squeeze every dollar out of customers, and I want to build companies that price fairly and give back to the people who use them. My strengths show up in how I sell: I win people over fast (Woo), tell the story clearly (Communication), and start before I feel ready (Activator).</p>
+        </div>
+        <div class="headed">
+          <span class="mono">Where I'm headed</span>
+          <b>Founder of a values-driven product or service company</b>
+          <span>Finding what customers actually need, pricing it fairly, and selling it myself.</span>
+        </div>
+        <dl class="facts">
+          <dt class="mono">Top 5 strengths</dt>
+          <dd><ul class="inline-list"><li>Woo</li><li>Communication</li><li>Positivity</li><li>Input</li><li>Activator</li></ul></dd>
+          <dt class="mono">Off the clock</dt>
+          <dd><ul class="inline-list"><li>Mountain biking</li><li>Skiing</li><li>Hockey</li><li>Woodworking</li><li>Building with AI</li></ul></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker mono">Skills</span>
+      <h2>What I bring to a sales team</h2>
+    </div>
+    <div class="skills">
+      <div>
+        <h3>Hard skills <span class="mono">Tools &amp; methods</span></h3>
+        <div class="hard">
+          <div class="hard-row"><span class="mono">Sales</span>
+            <ul class="tags"><li>Cold calling &amp; prospecting</li><li>Door-to-door</li><li>Objection handling</li><li>Closing</li><li>CRM software</li></ul></div>
+          <div class="hard-row"><span class="mono">Tools &amp; AI</span>
+            <ul class="tags"><li>Claude Code <small>custom skills</small></li><li>Prompt engineering</li><li>Excel</li><li>PowerPoint</li><li>Word</li><li>Canva</li><li>Unity <small>beginner</small></li></ul></div>
+          <div class="hard-row"><span class="mono">Languages</span>
+            <ul class="tags"><li>Spanish <small>fluent</small></li><li>ASL <small>basic conversational</small></li></ul></div>
+        </div>
+      </div>
+      <div>
+        <h3>Soft skills <span class="mono">Where I proved it</span></h3>
+        <ul class="soft">
+          <li><b>Relationship building</b><span>Woo · 77 fiber sales since June</span></li>
+          <li><b>Resilience under pressure</b><span>Two years of door-to-door</span></li>
+          <li><b>Building a process from scratch</b><span>No script at Tribe Marketing</span></li>
+          <li><b>Storytelling</b><span>Communication · taught thousands in Spanish</span></li>
+          <li><b>Self-starter</b><span>Activator · founded Window Wizards</span></li>
+          <li><b>Leading teams</b><span>10–20 volunteers · led a sales blitz</span></li>
+          <li><b>Teaching &amp; coaching</b><span>Positivity · Camp Hobe counselor</span></li>
+          <li><b>Deep research</b><span>Input · built /blueprint</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="interests"><span class="mono">Interested in</span><span>Values-driven startups · SaaS &amp; e-commerce · Consumer products · Community impact</span></div>
+  </div>
+</section>
+
+<section class="section" id="showcase">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker mono">Showcase</span>
+      <h2>Things I've built and sold</h2>
+      <p>Five projects from my jobs, my classes and my own time. Each one says where it came from and whether AI helped.</p>
+      <nav class="jump" aria-label="Projects">
+        <a href="#case-sales">$175K in 4 months</a>
+        <a href="#case-wartable">War Table</a>
+        <a href="#case-blueprint">/blueprint</a>
+        <a href="#case-context">AI context file</a>
+        <a href="#case-guitars">Handmade guitars</a>
+      </nav>
+    </div>
+
+    <div class="cases">
+
+      <article class="case" id="case-sales">
+        <div class="case-media">
+          <div class="two">
+            <div class="frame"><img src="img/customers-1.jpg" alt="James taking a selfie with a smiling customer on her porch" width="700" height="700" loading="lazy"></div>
+            <div class="frame"><img src="img/customers-2.jpg" alt="James taking a selfie with smiling customers at their front door" width="700" height="700" loading="lazy"></div>
+          </div>
+          <p class="cap">With customers in California, 2025.</p>
+        </div>
+        <div class="case-body">
+          <dl class="meta">
+            <div><dt class="mono">Source</dt><dd>Job · Tribe Marketing</dd></div>
+            <div><dt class="mono">My role</dt><dd>Door-to-door rep, solo</dd></div>
+            <div><dt class="mono">Year</dt><dd>2025</dd></div>
+          </dl>
+          <h3>#1 Rookie: $175K in 4 months</h3>
+          <div class="bl"><span class="mono">Bottom line</span><p>As a brand-new rep with no script, I had to build a sales process that worked on strangers' doorsteps, fast.</p></div>
+          <div class="metrics tnum">
+            <div><b>$175K</b><span>new revenue, 4 months</span></div>
+            <div><b>3–5</b><span>contracts closed a day</span></div>
+            <div><b>Top 10</b><span>of 50+ reps</span></div>
+          </div>
+          <div class="labeled">
+            <span class="mono">Approach</span><p>Sold Terminix and Clark pest control in Sacramento and San Francisco. I refined my pitch door by door, every day, and led with genuine connection instead of pressure.</p>
+            <span class="mono">Outcome</span><p>Contracts worth $600–$1,800 each, consistently above weekly quota, and #1 Rookie of the summer.</p>
+            <span class="mono">Takeaway</span><p class="takeaway">Knocking made me anxious at first. Doing it anyway every day is what made it stop being scary.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" id="case-wartable">
+        <div class="case-media">
+          <div class="frame"><video src="wartable.mp4" poster="img/wartable-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Gameplay of War Table: armies moving across a map of Europe" width="1100" height="538"></video></div>
+          <p class="cap">Round 1 on the Europe map, playing against the computer.</p>
+        </div>
+        <div class="case-body">
+          <dl class="meta">
+            <div><dt class="mono">Source</dt><dd>Personal project</dd></div>
+            <div><dt class="mono">My role</dt><dd>Designer &amp; project lead</dd></div>
+            <div><dt class="mono">Year</dt><dd>2026</dd></div>
+          </dl>
+          <h3>War Table <span class="status-tag">In progress</span></h3>
+          <div class="bl"><span class="mono">Bottom line</span><p>Could someone with no programming background ship a real game by directing AI? I built one to find out.</p></div>
+          <div class="metrics tnum">
+            <div><b>25</b><span>provinces on a map of Europe</span></div>
+            <div><b>576</b><span>automated rule checks</span></div>
+            <div><b>3</b><span>AI difficulty levels</span></div>
+          </div>
+          <div class="labeled">
+            <span class="mono">Approach</span><p>I wrote the design document and feature specs, then built one small system at a time. Each one passed automated tests before I play-tested it.</p>
+            <span class="mono">Outcome</span><p>Version 1 is finished, with naval invasions, fog of war and generals that rank up. Version 2 is underway.</p>
+            <span class="mono">AI used</span><p>Claude Code wrote the C# code and tests from my specs. Unity runs the game.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" id="case-blueprint">
+        <div class="case-media">
+          <div class="frame"><img src="img/blueprint-sauna.jpg" alt="Blueprint-style exploded view of a backyard sauna frame with numbered part callouts" loading="lazy"></div>
+          <div class="frame"><img src="img/blueprints-sheets.jpg" alt="Three blueprint cards: a backyard sauna, a USB flash drive, and a Garmin Forerunner 265 watch" loading="lazy"></div>
+          <p class="cap">Every numbered callout maps to a line on the parts and cut list. <span class="ai-chip">Made with AI</span></p>
+        </div>
+        <div class="case-body">
+          <dl class="meta">
+            <div><dt class="mono">Source</dt><dd>Personal project</dd></div>
+            <div><dt class="mono">My role</dt><dd>Creator</dd></div>
+            <div><dt class="mono">Year</dt><dd>2026</dd></div>
+          </dl>
+          <h3>/blueprint</h3>
+          <div class="bl"><span class="mono">Bottom line</span><p>I wanted to see exactly how things are made, so I built an AI tool that draws the blueprints.</p></div>
+          <div class="metrics tnum">
+            <div><b>3</b><span>blueprint sets</span></div>
+            <div><b>251</b><span>parts in the USB teardown</span></div>
+            <div><b>102</b><span>parts in the sauna plan</span></div>
+          </div>
+          <div class="labeled">
+            <span class="mono">Approach</span><p>Research published specs, then draw dimensioned and exploded views, parts and cut lists, and build steps. Every measurement is marked specified or estimated.</p>
+            <span class="mono">Outcome</span><p>A backyard sauna build plan, a USB flash drive and a Garmin Forerunner 265 watch, taken apart on paper.</p>
+            <span class="mono">AI used</span><p>A custom skill I wrote for Claude Code. Claude does the research and drawing; my skill sets the rules.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" id="case-context">
+        <div class="case-media">
+          <div class="frame" style="background:var(--surface)">
+            <svg viewBox="0 0 560 360" role="img" aria-label="Diagram: the context file's sections feed an AI assistant, which produces a career direction, a networking plan and this website" style="display:block;width:100%;height:auto">
+              <g font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5">
+                <rect x="28" y="28" width="220" height="304" rx="12" fill="var(--tag)"/>
+                <text x="48" y="58" fill="var(--muted)" font-size="10.5" letter-spacing="1.6">CONTEXT.MD</text>
+                <g fill="var(--ink)">
+                  <text x="48" y="96"># Who I am</text>
+                  <text x="48" y="128"># Top 5 strengths</text>
+                  <text x="48" y="160"># Skills + examples</text>
+                  <text x="48" y="192"># Experience</text>
+                  <text x="48" y="224"># Problems I'm drawn to</text>
+                  <text x="48" y="256"># Still figuring out</text>
+                  <text x="48" y="288"># How to use this file</text>
+                </g>
+                <path d="M256 180 H312" stroke="var(--gold)" stroke-width="2.5" fill="none"/>
+                <path d="M306 173 L318 180 L306 187 Z" fill="var(--gold)"/>
+                <circle cx="356" cy="180" r="36" fill="var(--forest)"/>
+                <text x="356" y="185" text-anchor="middle" fill="#F2F6F3" font-size="14" font-weight="500">AI</text>
+                <g stroke="var(--gold)" stroke-width="1.8" fill="none"><path d="M392 180 C420 180 420 96 446 96"/><path d="M392 180 H446"/><path d="M392 180 C420 180 420 264 446 264"/></g>
+                <g fill="var(--ink)" font-size="12">
+                  <text x="454" y="92">Career</text><text x="454" y="108">direction</text>
+                  <text x="454" y="176">Networking</text><text x="454" y="192">plan</text>
+                  <text x="454" y="260">This</text><text x="454" y="276">website</text>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <p class="cap">One source of truth about me, reused by any AI tool. <span class="ai-chip">Made with AI</span></p>
+        </div>
+        <div class="case-body">
+          <dl class="meta">
+            <div><dt class="mono">Source</dt><dd>Course · MKTG 1890, UVU</dd></div>
+            <div><dt class="mono">My role</dt><dd>Sole author</dd></div>
+            <div><dt class="mono">Year</dt><dd>Fall 2026</dd></div>
+          </dl>
+          <h3>My AI career context file</h3>
+          <div class="bl"><span class="mono">Bottom line</span><p>Generic AI gives generic career advice. I needed AI that actually knew me.</p></div>
+          <div class="labeled">
+            <span class="mono">Approach</span><p>Organized my strengths, experience, values and open questions into sections, with rules telling the AI never to invent anything about me.</p>
+            <span class="mono">Outcome</span><p>It shaped my career direction, my networking plan and the copy on this website.</p>
+            <span class="mono">AI used</span><p>Claude reads the file and drafts from it. I wrote and edit the file myself.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" id="case-guitars">
+        <div class="case-media">
+          <div class="two tall">
+            <div class="frame"><img src="img/guitar-map.jpg" alt="Back of a handmade guitar with a light-wood world map set into dark wood, and a compass rose" loading="lazy"></div>
+            <div class="frame"><img src="img/guitar-mountains.jpg" alt="Front of a handmade guitar with a mountain range and pine tree design burned into the top" loading="lazy"></div>
+          </div>
+          <p class="cap">A world map on one guitar's back, a mountain range on the other's front.</p>
+        </div>
+        <div class="case-body">
+          <dl class="meta">
+            <div><dt class="mono">Source</dt><dd>Course · HS woodworking</dd></div>
+            <div><dt class="mono">My role</dt><dd>Builder, start to finish</dd></div>
+            <div><dt class="mono">Year</dt><dd>High school</dd></div>
+          </dl>
+          <h3>Handmade acoustic guitars</h3>
+          <div class="bl"><span class="mono">Bottom line</span><p>Turn raw wood into instruments good enough to play every day.</p></div>
+          <div class="labeled">
+            <span class="mono">Approach</span><p>Shaped, assembled and finished each guitar by hand, with artwork I designed for each one.</p>
+            <span class="mono">Outcome</span><p>Two finished, playable guitars that I still play today.</p>
+            <span class="mono">Takeaway</span><p class="takeaway">When something matters to me, I slow down and get every detail right.</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="resume">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker mono">Resume</span>
+      <h2>The one-page version</h2>
+      <p>No download needed. Scroll through it right here.</p>
+    </div>
+    <div class="paper-wrap">
+      <div class="paper-bar">
+        <p><span class="mono">James_Tillotson_resume</span>1 page · Updated Nov 2026</p>
+        <a class="btn btn-dark" href="https://jamestillotson.me/resume/James_Tillotson_resume.pdf" target="_blank" rel="noopener">Download PDF
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+      </div>
+      <div class="sheet">
+        <article class="paper" aria-label="James Tillotson's resume">
+<h3 class="r-name">James Tillotson</h3>
+<p class="r-contact">(719) 744-3873 <span>|</span> TillotsonRJames@gmail.com <span>|</span> <a href="https://www.linkedin.com/in/james-tillotson" target="_blank" rel="noopener">linkedin.com/in/james-tillotson</a></p>
+<h4 class="r-sec">Education</h4>
+<div class="r-row r-org"><b>Utah Valley University – Woodbury School of Business</b><span>Orem, UT</span></div>
+<div class="r-row r-role"><i>Bachelor of Science in Professional Sales, Minor in Marketing</i><span>Apr 2027</span></div>
+<h4 class="r-sec">Experience</h4>
+<div class="r-row r-org"><b>Miller Bros Sales</b><span>Utah</span></div>
+<div class="r-row r-role"><i>Door-to-Door Sales Rep</i><span>Jun 2026 – Present</span></div>
+<ul class="r-list">
+<li>Closed 77 fiber sales since June 2026, selling Utopia Fiber door to door across Utah</li>
+<li>Worked several team sales blitzes and led one of them</li>
+</ul>
+<div class="r-row r-org"><b>Acquisition Headquarters (AHQ)</b><span>Salt Lake City, UT / San Diego, CA</span></div>
+<div class="r-row r-role"><i>VP of Sales</i><span>Feb–Apr &amp; Oct–Nov 2026</span></div>
+<ul class="r-list">
+<li>Brought on twice to drive sales for AHQ’s conferences in Salt Lake City and San Diego, and worked AcquiCon on site</li>
+</ul>
+<div class="r-row r-org"><b>NeuroNova</b><span>Provo, UT</span></div>
+<div class="r-row r-role"><i>SDR</i><span>Nov 2025 – Apr 2026</span></div>
+<ul class="r-list">
+<li>Made 70+ cold calls and 30 follow-ups daily in the behavioral health sector</li>
+<li>Consistently led a 4-person SDR team in meetings booked, setting 2–3 qualified demos per day with a ~30:1 call-to-meeting conversion rate</li>
+<li>Exceeded weekly meeting quota every week — the only team member to do so — averaging 1–2 meetings above target through disciplined outreach and strong objection handling</li>
+</ul>
+<div class="r-row r-org"><b>Tribe Marketing – Terminix &amp; Clark Pest Control</b><span>Sacramento/San Francisco, CA</span></div>
+<div class="r-row r-role"><i>Door-to-Door Sales Rep</i><span>Nov 2024 – Oct 2025</span></div>
+<ul class="r-list">
+<li>Drove over $175,000 in new revenue within four months by prospecting and closing residential contracts through daily door-to-door outreach.</li>
+<li>Averaged 3–5 new contracts per day, each valued at $600–$1,800, consistently exceeding weekly sales quotas</li>
+<li>Ranked in the top 10 of a 50+ member sales team and finished the summer as #1 Rookie</li>
+</ul>
+<div class="r-row r-org"><b>Window Wizards</b><span>Sandy, UT</span></div>
+<div class="r-row r-role"><i>Owner &amp; Operator</i><span>May 2020 – Sep 2024</span></div>
+<ul class="r-list">
+<li>Founded a residential window-cleaning business and built a base of 100+ repeat clients through referrals, door-to-door outreach, and community marketing</li>
+<li>Maintained a 94% customer retention rate over three years of operation</li>
+</ul>
+<h4 class="r-sec">Leadership &amp; Service</h4>
+<div class="r-row r-org"><b>Camp Hobe</b><span>Salt Lake City, UT</span></div>
+<div class="r-row r-role"><i>Camp Counselor</i><span>May 2022 – Present</span></div>
+<ul class="r-list">
+<li>Supervised and guided children ages 6–11 with cancer during week-long sessions, fostering engagement, teamwork, and safety while facilitating therapeutic activities.</li>
+</ul>
+<div class="r-row r-org"><b>The Church of Jesus Christ of Latter-day Saints</b><span>Mendoza, Argentina</span></div>
+<div class="r-row r-role"><i>Full-Time Representative</i><span>Jun 2022 – Jun 2024</span></div>
+<ul class="r-list">
+<li>Led and worked alongside teams of 10-20 volunteers to accomplish outreach objectives, directly teaching and assisting thousands of individuals and families across Argentina</li>
+<li>Conducted thousands of one-on-one and group discussions in Spanish, strengthening persuasion, listening, and presentation skills.</li>
+</ul>
+<h4 class="r-sec">Awards, Skills &amp; Interests</h4>
+<ul class="r-list">
+<li><b>Languages:</b> Fluent in Spanish; basic conversational American Sign Language (ASL)</li>
+<li><b>Skills:</b> Cold calling &amp; prospecting, objection handling, public speaking, strategic planning, CRM software, Microsoft Office (Excel, PowerPoint, Word), Claude Code &amp; AI prompting</li>
+<li><b>Awards:</b> #1 Rookie, Tribe Marketing (2025); Utah State Lacrosse Champion, Alta High School (2021); Senior Class President &amp; Vice President</li>
+<li><b>Interests:</b> Mountain biking, skiing, hockey, woodworking; past volunteer with Give Kids The World, Make-A-Wish, and a local women’s shelter</li>
+</ul>
+
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="involvement">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker mono">Certifications &amp; Involvement</span>
+      <h2>Leading, serving, and still growing</h2>
+    </div>
+    <div class="involve">
+      <div>
+        <h3>Leadership</h3>
+        <ul>
+          <li><span class="mono">2026</span><b>Blitz lead, Miller Bros Sales</b><span>Led one of the team's door-to-door fiber blitzes</span></li>
+          <li><span class="mono">2026</span><b>VP of Sales, AHQ</b><span>Brought on twice to drive conference sales in Salt Lake City and San Diego</span></li>
+          <li><span class="mono">2025–2026</span><b>Top meeting-setter, NeuroNova</b><span>Led a 4-person SDR team; only rep to beat quota every week</span></li>
+          <li><span class="mono">2020–2024</span><b>Founder, Window Wizards</b><span>100+ repeat clients, 94% retention</span></li>
+          <li><span class="mono">2021</span><b>Senior Class President</b><span>Alta High School</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Service</h3>
+        <ul>
+          <li><span class="mono">2022–present</span><b>Camp Counselor, Camp Hobe</b><span>Week-long camps for children ages 6–11 with cancer</span></li>
+          <li><span class="mono">2022–2024</span><b>Full-time volunteer service</b><span>Mendoza, Argentina. Led teams of 10–20 volunteers and taught thousands of people in Spanish</span></li>
+          <li><span class="mono">Past</span><b>Volunteer</b><span>Give Kids The World · Make-A-Wish · a local women's shelter</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Awards &amp; events</h3>
+        <ul>
+          <li><span class="mono">2025</span><b>#1 Rookie</b><span>Tribe Marketing, top 10 of 50+ reps</span></li>
+          <li><span class="mono">2026</span><b>AcquiCon</b><span>Worked the conference on site with AHQ</span></li>
+          <li><span class="mono">2021</span><b>Utah State Lacrosse Champion</b><span>Alta High School</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="kicker mono">Contact</span>
+      <h2>Let's build something honest.</h2>
+      <p class="lede">I'm open to sales and business development roles at values-driven startups and SaaS companies, and I'm always up for a conversation about entrepreneurship.</p>
+      <div class="channels">
+        <div class="channel">
+          <span class="mono">Email</span>
+          <a id="email" href="mailto:tillotsonrjames@gmail.com">tillotsonrjames@gmail.com</a>
+          <button class="copy" id="copy-email" type="button">Copy</button>
+        </div>
+        <div class="channel">
+          <span class="mono">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/james-tillotson" target="_blank" rel="noopener">linkedin.com/in/james-tillotson</a>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+      </div>
+    </div>
+    <figure class="contact-photo">
+      <img src="img/ahq-conference.jpg" alt="James smiling in a selfie at an AHQ conference, with the stage and attendees behind him" width="640" height="800" loading="lazy">
+      <figcaption>Working the AHQ conference, 2026</figcaption>
+    </figure>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <span>© 2026 James Tillotson · <a href="#top">Back to top ↑</a></span>
+    <span>Designed and built with Claude Code from my career context file. Photos are my own.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Topographic contour lines (decorative). Each layer is drawn at the section's real pixel size,
+  // so ring spacing is the same everywhere. Centers are fractions of width/height; values past 0..1
+  // sit off the edge, so only a corner of the "terrain" shows.
+  var TOPO={
+    top:        {tone:'dark',  centers:[[.80,.28]],            rings:24, step:42, sx:1.35, seed:0},
+    about:      {tone:'light', centers:[[1.02,-.04]],          rings:13, step:38, sx:1.25, seed:1.7},
+    skills:     {tone:'light', centers:[[-.04,1.06]],          rings:12, step:38, sx:1.3,  seed:3.1},
+    showcase:   {tone:'light', centers:[[-.06,.30],[1.06,.78]], rings:12, step:40, sx:1.2,  seed:4.6},
+    resume:     {tone:'light', centers:[[1.05,.12]],           rings:12, step:38, sx:1.3,  seed:6.2},
+    involvement:{tone:'light', centers:[[-.03,.96]],           rings:11, step:38, sx:1.3,  seed:7.4},
+    contact:    {tone:'dark',  centers:[[.12,1.08]],           rings:20, step:42, sx:1.4,  seed:9.0}
+  };
+  var NS='http://www.w3.org/2000/svg';
+  function ring(cx,cy,r,sx,k,seed){
+    var d='';
+    for(var i=0;i<=120;i++){
+      var a=i/120*Math.PI*2;
+      var w=1+0.10*Math.sin(3*a+k*0.35+seed)+0.06*Math.sin(5*a-k*0.2+seed*1.3)+0.04*Math.cos(7*a+k*0.5-seed);
+      d+=(i?'L':'M')+(cx+r*w*Math.cos(a)*sx).toFixed(1)+' '+(cy+r*w*Math.sin(a)).toFixed(1);
+    }
+    return d+'Z';
+  }
+  function drawTopo(el,cfg,svg){
+    var W=el.clientWidth,H=el.clientHeight; if(!W||!H) return;
+    svg.setAttribute('viewBox','0 0 '+W+' '+H);
+    var out='';
+    cfg.centers.forEach(function(c,ci){
+      for(var k=1;k<=cfg.rings;k++) out+='<path d="'+ring(c[0]*W,c[1]*H,k*cfg.step,cfg.sx,k,cfg.seed+ci*2.3)+'"/>';
+    });
+    svg.innerHTML=out;
+  }
+  Object.keys(TOPO).forEach(function(id){
+    var el=document.getElementById(id); if(!el) return;
+    var svg=document.createElementNS(NS,'svg');
+    svg.setAttribute('class','topo on-'+TOPO[id].tone); svg.setAttribute('aria-hidden','true');
+    svg.setAttribute('preserveAspectRatio','none');
+    el.insertBefore(svg,el.firstChild);
+    var draw=function(){drawTopo(el,TOPO[id],svg);}; draw();
+    if('ResizeObserver' in window){var t;new ResizeObserver(function(){cancelAnimationFrame(t);t=requestAnimationFrame(draw);}).observe(el);}
+  });
+
+  // Mobile menu
+  var nav=document.getElementById('nav'),btn=document.getElementById('menu-btn');
+  btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'Close':'Menu';});
+  document.querySelectorAll('#links a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='Menu';});});
+
+  // Highlight the section in view
+  var links={};document.querySelectorAll('#links a[href^="#"]').forEach(function(a){links[a.getAttribute('href').slice(1)]=a;});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){Object.values(links).forEach(function(l){l.classList.remove('active')});var l=links[e.target.id];if(l)l.classList.add('active');}});},{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(links).forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s);});
+  }
+
+  // Respect reduced motion for the gameplay clip
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('video[autoplay]').forEach(function(v){v.removeAttribute('autoplay');v.pause();});}
+
+  // Copy email
+  document.getElementById('copy-email').addEventListener('click',function(){
+    var b=this,t='tillotsonrjames@gmail.com';
+    function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800);}
+    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('email'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected';}
+    try{navigator.clipboard.writeText(t).then(done,fallback);}catch(e){fallback();}
+  });
+})();
+</script>
+</body>
+</html>
